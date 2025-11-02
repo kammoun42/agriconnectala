@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'package:agriconnect1/screens/chat_secreen.dart';
 import 'package:agriconnect1/screens/map_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -135,7 +136,7 @@ class _AppWrapperState extends State<AppWrapper> {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      home: _isLoggedIn! ? const HomeScreen() : const MapScreen(),
+      home: _isLoggedIn! ? const HomeScreen() :  ChatScreen(),
       routes: {
         '/welcome': (context) => const WelcomeScreen(),
         '/login': (context) => const SignInScreen(),
