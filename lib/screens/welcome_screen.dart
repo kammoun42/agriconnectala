@@ -31,7 +31,7 @@ class WelcomeScreen extends StatelessWidget {
                         TextSpan(
                             text: 'WELCOME\n',
                             style: TextStyle(
-                              fontSize: 48.0,              // Taille proche de SODIAS
+                              fontSize: 48.0,
                               fontWeight: FontWeight.bold, // Équivalent du style gras
                               fontFamily: 'BebasNeue',     // Ou 'Anton', 'Oswald', selon ce que tu ajoutes
                               letterSpacing: 1.5, color: Colors.black,

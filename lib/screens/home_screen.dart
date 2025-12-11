@@ -10,6 +10,8 @@ import 'analysis_screen.dart';
 import 'localization_provider.dart';
 import 'smart_irrigation_advisor_screen.dart';
 import 'chatbot_screen.dart'; // 👈 Import du chatbot
+import 'chat_secreen.dart';
+import 'map_screen.dart';
 
 class Schedule {
   Map<String, bool> days;
@@ -152,11 +154,6 @@ class _HomeScreenState extends State<HomeScreen> {
                       fontWeight: FontWeight.bold, fontSize: 18)),
               const SizedBox(height: 10),
               Row(mainAxisAlignment: MainAxisAlignment.spaceAround, children: [
-                _dashboardItem(t('Pressure'), "1013.25 hPa"),
-                _dashboardItem(t('Frequency'), "${frequency.toStringAsFixed(1)} Hz"),
-              ]),
-              const SizedBox(height: 10),
-              Row(mainAxisAlignment: MainAxisAlignment.spaceAround, children: [
                 _dashboardItem(t('active_valves'), "$openValves/$numberOfValves"),
                 _dashboardItem(t('active_pumps'), "$openPumps/$numberOfPumps"),
               ]),
@@ -221,7 +218,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   }).toList(),
                 ),
                 ListTile(
-                  title: Text("Heure: ${sched.startTime.format(context)}"),
+                  title: Text("${t('heure')}: ${sched.startTime.format(context)}"),
                   trailing: const Icon(Icons.access_time),
                   onTap: () async {
                     final newTime = await showTimePicker(
@@ -234,7 +231,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   },
                 ),
                 ListTile(
-                  title: Text("Durée: ${sched.durationMinutes} min"),
+                  title: Text("${t('duree')}: ${sched.durationMinutes} min"),
                   trailing: const Icon(Icons.timer),
                   onTap: () async {
                     final ctrl = TextEditingController(
@@ -268,7 +265,10 @@ class _HomeScreenState extends State<HomeScreen> {
                   },
                   icon: const Icon(Icons.delete, color: Colors.red),
                   label:
-                  const Text("Supprimer", style: TextStyle(color: Colors.red)),
+                  Text(
+                    t('supprimer'),
+                    style: const TextStyle(color: Colors.red),
+                  ),
                 )
               ],
             ),
@@ -377,14 +377,16 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             ListTile(
               leading: const Icon(Icons.water_drop, color: Colors.black),
-              title: const Text("Smart Irrigation Advisor",
-                  style: TextStyle(color: Colors.black, fontSize: 18)),
+              title: Text(
+                t('suivi_geographique'), // utilisation dynamique de la traduction
+                style: const TextStyle(color: Colors.black, fontSize: 18),
+              ),
               onTap: () {
                 Navigator.of(context).pop();
                 Navigator.push(
-                    context,
-                    MaterialPageRoute(
-                        builder: (_) => const SmartIrrigationAdvisorScreen()));
+                  context,
+                  MaterialPageRoute(builder: (_) => const MapScreen()),
+                );
               },
             ),
             ListTile(
@@ -561,7 +563,7 @@ class _HomeScreenState extends State<HomeScreen> {
         onPressed: () {
           Navigator.push(
             context,
-            MaterialPageRoute(builder: (context) => const ChatScreen()),
+            MaterialPageRoute(builder: (context) => ChatScreen()),
           );
         },
         backgroundColor: Colors.white, // couleur du bouton

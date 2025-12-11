@@ -104,5 +104,19 @@
   "enter": "Please enter your",
   "schedule": "Schedule",
   "add_schedule": "Add schedule",
-  "frequency": "Frequency"
+  "frequency": "Frequency",
+  "heure": "Time",
+  "duree": "Duration",
+  "supprimer": "Delete",
+  "suivi_geographique": "Real-Time Geographic Tracking",
+  "enable_location_services": "Please enable location services",
+  "location_denied_permanently": "Location permissions are permanently denied",
+  "weather_info": "Weather Info",
+  "humidity": "Humidity",
+  "wind": "Wind",
+  "pressure": "Pressure",
+  "close": "Close",
+  "choose_location": "Please choose location",
+  "map_screen": "Map Screen",
+  "search_location": "Search for location"
  }

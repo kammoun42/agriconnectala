@@ -103,5 +103,20 @@
   "ok": "OK",
   "enter": "Veuillez entrer votre",
   "schedule": "Horaire",
-  "add_schedule": "Ajouter un horaire"
+  "add_schedule": "Ajouter un horaire",
+  "heure": "heure",
+  "duree": "Durée",
+  "supprimer": "Supprimer",
+  "suivi_geographique": "Suivi Géographique en Temps Réel",
+  "enable_location_services": "Veuillez activer les services de localisation",
+  "location_denied_permanently": "Les autorisations de localisation sont définitivement refusées",
+  "weather_info": "Informations météo",
+  "humidity": "Humidité",
+  "wind": "Vent",
+  "pressure": "Pression",
+  "close": "Fermer",
+  "choose_location": "Veuillez choisir un emplacement",
+  "map_screen": "Écran de la carte",
+  "search_location": "Rechercher un emplacement"
+
 }

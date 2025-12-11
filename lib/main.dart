@@ -136,7 +136,7 @@ class _AppWrapperState extends State<AppWrapper> {
         GlobalWidgetsLocalizations.delegate,
         GlobalCupertinoLocalizations.delegate,
       ],
-      home: _isLoggedIn! ? const HomeScreen() :  ChatScreen(),
+      home: _isLoggedIn! ? const HomeScreen() :  WelcomeScreen(),
       routes: {
         '/welcome': (context) => const WelcomeScreen(),
         '/login': (context) => const SignInScreen(),
